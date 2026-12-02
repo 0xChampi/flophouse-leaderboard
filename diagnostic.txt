@@ -1,0 +1,1 @@
+Trigger a minimal public Actions diagnostic.
